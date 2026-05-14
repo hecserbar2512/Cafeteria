@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Descubre la mejor cafetería artesanal con café premium, ambiance elegante y ambiente acogedor">
+    <meta name="keywords" content="café, cafetería, café artesanal, reservas, restaurante">
+    <meta name="author" content="Cafetería Premium">
+    <meta property="og:title" content="Cafetería Premium - Tu Destino de Café Perfecto">
+    <meta property="og:description" content="Descubre la mejor cafetería con café premium y ambiente elegante">
+    <meta property="og:type" content="website">
+    
+    <title>Cafetería Premium - Café Artesanal de Calidad</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">
+                <span class="logo-icon">☕</span>
+                <span>Cafetería Premium</span>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#inicio" class="nav-link">Inicio</a></li>
+                <li><a href="#acerca" class="nav-link">Acerca de</a></li>
+                <li><a href="#menu" class="nav-link">Menú</a></li>
+                <li><a href="#galeria" class="nav-link">Galería</a></li>
+                <li><a href="#resenas" class="nav-link">Reseñas</a></li>
+                <li><a href="#reserva" class="nav-link">Reserva</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Bienvenido a Nuestro Café</h1>
+            <p class="hero-subtitle">Vive la experiencia del café artesanal en su máxima expresión</p>
+            <button class="cta-button" onclick="document.getElementById('reserva').scrollIntoView({behavior: 'smooth'})">Reserva Ahora</button>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="acerca" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2>Acerca de Nosotros</h2>
+                <p class="section-subtitle">Nuestra historia y pasión por el café</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>La Excelencia en Cada Taza</h3>
+                    <p>Desde hace más de 10 años, nos dedicamos a traerte los mejores granos de café seleccionados cuidadosamente de las mejores regiones del mundo. Cada taza que preparamos es una obra maestra de dedicación y pasión.</p>
+                    <p>Nuestro equipo de baristas certificados aseguran que cada bebida sea perfecta. Creemos que el café es más que una bebida, es una experiencia, un momento para conectar y disfrutar.</p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <h4>10+</h4>
+                            <p>Años de Experiencia</p>
+                        </div>
+                        <div class="stat">
+                            <h4>15+</h4>
+                            <p>Variedades de Café</p>
+                        </div>
+                        <div class="stat">
+                            <h4>5000+</h4>
+                            <p>Clientes Satisfechos</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <span>☕ Espacio para Imagen</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu">
+        <div class="container">
+            <div class="section-header">
+                <h2>Nuestro Menú</h2>
+                <p class="section-subtitle">Deléitate con nuestras especialidades</p>
+            </div>
+            
+            <div class="menu-filters">
+                <button class="filter-btn active" data-filter="all">Todos</button>
+                <button class="filter-btn" data-filter="cafe">Cafés</button>
+                <button class="filter-btn" data-filter="pasteles">Pasteles</button>
+                <button class="filter-btn" data-filter="bebidas">Bebidas</button>
+            </div>
+
+            <div class="menu-grid">
+                <!-- Cafés -->
+                <div class="menu-item" data-category="cafe">
+                    <div class="item-header">
+                        <h3>Espresso Clásico</h3>
+                        <span class="price">$3.50</span>
+                    </div>
+                    <p>Espresso puro, intenso y aromático con crema perfecta</p>
+                </div>
+                <div class="menu-item" data-category="cafe">
+                    <div class="item-header">
+                        <h3>Cappuccino Cremoso</h3>
+                        <span class="price">$4.50</span>
+                    </div>
+                    <p>Espresso con leche vaporizada y arte latte perfecto</p>
+                </div>
+                <div class="menu-item" data-category="cafe">
+                    <div class="item-header">
+                        <h3>Americano Robusto</h3>
+                        <span class="price">$3.75</span>
+                    </div>
+                    <p>Espresso diluido en agua caliente, suave pero potente</p>
+                </div>
+                <div class="menu-item" data-category="cafe">
+                    <div class="item-header">
+                        <h3>Café Latte Artesanal</h3>
+                        <span class="price">$4.75</span>
+                    </div>
+                    <p>Café con leche en proporción perfecta y arte latte</p>
+                </div>
+
+                <!-- Pasteles -->
+                <div class="menu-item" data-category="pasteles">
+                    <div class="item-header">
+                        <h3>Croissant de Almendra</h3>
+                        <span class="price">$3.25</span>
+                    </div>
+                    <p>Hojaldre delicado con relleno de crema de almendra</p>
+                </div>
+                <div class="menu-item" data-category="pasteles">
+                    <div class="item-header">
+                        <h3>Brownie de Chocolate</h3>
+                        <span class="price">$2.75</span>
+                    </div>
+                    <p>Chocolate oscuro intenso, húmedo y delicioso</p>
+                </div>
+                <div class="menu-item" data-category="pasteles">
+                    <div class="item-header">
+                        <h3>Tarta de Queso</h3>
+                        <span class="price">$4.25</span>
+                    </div>
+                    <p>Clásica tarta de queso neoyorquina con base de galleta</p>
+                </div>
+                <div class="menu-item" data-category="pasteles">
+                    <div class="item-header">
+                        <h3>Pan de Canela</h3>
+                        <span class="price">$2.50</span>
+                    </div>
+                    <p>Esponjoso pan enrollado con azúcar y canela</p>
+                </div>
+
+                <!-- Bebidas -->
+                <div class="menu-item" data-category="bebidas">
+                    <div class="item-header">
+                        <h3>Matcha Latte</h3>
+                        <span class="price">$5.25</span>
+                    </div>
+                    <p>Té matcha premium con leche vaporizada y miel</p>
+                </div>
+                <div class="menu-item" data-category="bebidas">
+                    <div class="item-header">
+                        <h3>Chocolate Caliente Premium</h3>
+                        <span class="price">$4.50</span>
+                    </div>
+                    <p>Chocolate belga con leche y crema batida</p>
+                </div>
+                <div class="menu-item" data-category="bebidas">
+                    <div class="item-header">
+                        <h3>Smoothie de Fresa</h3>
+                        <span class="price">$4.75</span>
+                    </div>
+                    <p>Fresa fresca con yogur y un toque de miel</p>
+                </div>
+                <div class="menu-item" data-category="bebidas">
+                    <div class="item-header">
+                        <h3>Té Helado Premium</h3>
+                        <span class="price">$3.50</span>
+                    </div>
+                    <p>Té artesanal helado con limón y hierbas frescas</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="galeria" class="gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2>Galería</h2>
+                <p class="section-subtitle">Momentos especiales en nuestro café</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item gallery-item-1">
+                    <div class="gallery-placeholder">
+                        <span>☕ Galería 1</span>
+                    </div>
+                    <div class="gallery-overlay">
+                        <p>Nuestro espacio premium</p>
+                    </div>
+                </div>
+                <div class="gallery-item gallery-item-2">
+                    <div class="gallery-placeholder">
+                        <span>☕ Galería 2</span>
+                    </div>
+                    <div class="gallery-overlay">
+                        <p>Barista en acción</p>
+                    </div>
+                </div>
+                <div class="gallery-item gallery-item-3">
+                    <div class="gallery-placeholder">
+                        <span>☕ Galería 3</span>
+                    </div>
+                    <div class="gallery-overlay">
+                        <p>Especialidades del café</p>
+                    </div>
+                </div>
+                <div class="gallery-item gallery-item-4">
+                    <div class="gallery-placeholder">
+                        <span>☕ Galería 4</span>
+                    </div>
+                    <div class="gallery-overlay">
+                        <p>Eventos y reuniones</p>
+                    </div>
+                </div>
+                <div class="gallery-item gallery-item-5">
+                    <div class="gallery-placeholder">
+                        <span>☕ Galería 5</span>
+                    </div>
+                    <div class="gallery-overlay">
+                        <p>Ambiente acogedor</p>
+                    </div>
+                </div>
+                <div class="gallery-item gallery-item-6">
+                    <div class="gallery-placeholder">
+                        <span>☕ Galería 6</span>
+                    </div>
+                    <div class="gallery-overlay">
+                        <p>Creatividad en cada taza</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="resenas" class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2>Lo que Dicen Nuestros Clientes</h2>
+                <p class="section-subtitle">Testimonios de clientes satisfechos</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Mejor café que he probado en años. La atención es impecable y el ambiente es perfecto para trabajar o simplemente relajarse."</p>
+                    <div class="testimonial-author">
+                        <strong>María González</strong>
+                        <span>Visitante Regular</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Organicé un evento pequeño aquí y fue maravilloso. El equipo es profesional, amable y los detalles hacen la diferencia."</p>
+                    <div class="testimonial-author">
+                        <strong>Carlos Rodríguez</strong>
+                        <span>Anfitrión de Eventos</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Desayunar aquí es toda una ceremonia. Los pasteles son frescos y deliciosos. Es mi lugar favorito en la ciudad."</p>
+                    <div class="testimonial-author">
+                        <strong>Laura Martínez</strong>
+                        <span>Amante del Café</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservation Section -->
+    <section id="reserva" class="reservation">
+        <div class="container">
+            <div class="section-header">
+                <h2>Haz Tu Reserva</h2>
+                <p class="section-subtitle">Asegura tu lugar en nuestro café</p>
+            </div>
+            
+            <form class="reservation-form" id="reservationForm">
+                <div class="form-group">
+                    <label for="nombre">Nombre Completo *</label>
+                    <input type="text" id="nombre" name="nombre" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Correo Electrónico *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="telefono">Teléfono *</label>
+                    <input type="tel" id="telefono" name="telefono" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="fecha">Fecha de la Reserva *</label>
+                    <input type="date" id="fecha" name="fecha" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="huespedes">Número de Huéspedes *</label>
+                    <select id="huespedes" name="huespedes" required>
+                        <option value="">Selecciona cantidad</option>
+                        <option value="1">1 Persona</option>
+                        <option value="2">2 Personas</option>
+                        <option value="3">3 Personas</option>
+                        <option value="4">4 Personas</option>
+                        <option value="5">5 Personas</option>
+                        <option value="6">6 Personas</option>
+                        <option value="7">7 Personas</option>
+                        <option value="8">8 Personas</option>
+                        <option value="más">Más de 8</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="mensaje">Mensaje (Opcional)</label>
+                    <textarea id="mensaje" name="mensaje" rows="4" placeholder="Cuéntanos si tienes solicitudes especiales..."></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">Enviar Reserva</button>
+                <div id="messageBox" class="message-box"></div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Cafetería Premium</h3>
+                    <p>Tu destino favorito para disfrutar del mejor café artesanal en un ambiente elegante y acogedor.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Horario</h3>
+                    <ul>
+                        <li>Lunes - Viernes: 7:00 AM - 9:00 PM</li>
+                        <li>Sábado: 8:00 AM - 10:00 PM</li>
+                        <li>Domingo: 9:00 AM - 8:00 PM</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contacto</h3>
+                    <ul>
+                        <li>📞 +1 (555) 123-4567</li>
+                        <li>📧 info@cafeteriapremium.com</li>
+                        <li>📍 Calle Principal 123, Ciudad</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Síguenos</h3>
+                    <div class="social-links">
+                        <a href="#" class="social-icon">f</a>
+                        <a href="#" class="social-icon">📷</a>
+                        <a href="#" class="social-icon">🐦</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Cafetería Premium. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/555123456789?text=Hola,%20me%20gustaría%20información%20sobre%20reservas" target="_blank" class="whatsapp-float" title="Contáctanos por WhatsApp">
+        💬
+    </a>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
