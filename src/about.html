@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Sit&Joy Café</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <!-- Include header component -->
+        <div id="header"></div>
+    </header>
+
+    <main>
+        <section class="about">
+            <h1>About Sit&Joy Café</h1>
+            <p>Welcome to Sit&Joy, where every cup of coffee is brewed with passion and every dish is crafted with love. Our café was founded in 2020 with the mission to create a cozy space for friends and families to gather, relax, and enjoy delicious food and beverages.</p>
+            <p>At Sit&Joy, we believe in using the freshest ingredients sourced from local farms. Our menu features a variety of options, from artisanal coffees and teas to delectable pastries and hearty meals. We strive to provide a welcoming atmosphere where everyone feels at home.</p>
+            <p>Join us for a delightful experience, whether you're here for a quick coffee break or a leisurely meal. We look forward to serving you!</p>
+        </section>
+    </main>
+
+    <footer>
+        <!-- Include footer component -->
+        <div id="footer"></div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        // Load header and footer components
+        fetch('components/header.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('header').innerHTML = data;
+            });
+
+        fetch('components/footer.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('footer').innerHTML = data;
+            });
+    </script>
+</body>
+</html>
